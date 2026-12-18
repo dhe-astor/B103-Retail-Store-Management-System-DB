@@ -192,7 +192,7 @@ https://github.com/dhe-astor/B103-Retail-Store-Management-System-DB
 
 **Video Demonstration:**
 
-[Insert your 3–5 minute demonstration video link here.]
+
 
 ## 11. Project Conclusion
 
